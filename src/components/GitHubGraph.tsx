@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { site } from "@/config/site";
-import { Reveal, SectionHeader } from "./reveal";
-import { GitHubIcon, ArrowUpRight } from "./icons";
+import { Reveal, SectionHeader } from "./Reveal";
+import { GitHubIcon, ArrowUpRight } from "./Icons";
 import { useEffect, useState } from "react";
 
 const WEEKS = 53;

@@ -16,7 +16,7 @@ import {
   BookOpen,
   Mail
 } from "lucide-react";
-import { GitHubIcon } from "./icons";
+import { GitHubIcon } from "./Icons";
 
 interface PaletteItem {
   id: string;
