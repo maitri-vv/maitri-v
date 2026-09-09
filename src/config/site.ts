@@ -64,8 +64,8 @@ export const site = {
   greeting: "Hey, I'm Maitri",
   tagline: "I build intelligent digital experiences with clarity and purpose.",
   about: [
-    "Hey, I'm Maitri — a full-stack developer & designer crafting AI-powered products, delightful interfaces, and scalable systems that make an impact.",
-    "I enjoy the intersection of design, code, and AI. From crafting delightful user experiences to architecting scalable backend systems, I focus on building products that are thoughtful, efficient, and impactful.",
+    "Hey, I'm Maitri, a full-stack developer & sometimes a designer crafting AI-powered products, delightful interfaces, and scalable systems that make an impact.",
+    "I enjoy the bldg stuff that radiates unique vibes and resonates with people. Some of my work includes 3D web experiences, generative AI workflows, and interactive web applications.",
     "Currently exploring: AI Agents, System Design, 3D Web Experiences, and Generative UI.",
   ],
   tldr: [
